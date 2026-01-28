@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hosting SAMP & Bot</title>
+  <style>
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:linear-gradient(180deg,#050b1e,#0b1433);
+      color:#fff;
+    }
+    h1,h2,h3{margin:0 0 10px}
+    .container{padding:20px}
+    .header{text-align:center;margin-bottom:25px}
+    .header h1{color:#3fd0ff}
+    .header p{opacity:.8}
+    .card{
+      background:#070f2b;
+      border-radius:15px;
+      padding:20px;
+      margin-bottom:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,.4)
+    }
+    .btn{
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 16px;
+      background:#2ecc71;
+      color:#fff;
+      text-decoration:none;
+      border-radius:10px;
+      font-weight:bold
+    }
+    .btn.back{background:#3498db}
+    ul{padding-left:18px}
+    .hidden{display:none}
+  </style>
+</head>
+<body><div class="container">  <!-- HOME -->  <section id="home">
+    <div class="header">
+      <h1>Jual Hosting SAMP & Bot & Adp</h1>
+      <p>Fast • Stabil • Murah</p>
+    </div><div class="card">
+  <h2>Hosting SAMP</h2>
+  <a class="btn" onclick="show('samp')">Lihat Paket</a>
+</div>
+
+<div class="card">
+  <h2>Hosting Bot</h2>
+  <a class="btn" onclick="show('bot')">Lihat Paket</a>
+</div>
+
+<div class="card">
+  <h2>Admin Panel</h2>
+  <a class="btn" onclick="show('panel')">Lihat Paket</a>
+</div>
+
+  </section>  <!-- SAMP -->  <section id="samp" class="hidden">
+    <h2>Paket Hosting SAMP</h2><div class="card">
+  <h3>Paket 1</h3>
+  <ul>
+    <li>CPU 150%</li>
+    <li>DISK CPU 21</li>
+    <li>MEMORY 20</li>
+    <li>SLOT PLAYER 50</li>
+    <li>OPEN PORT VOICE</li>
+    <li>EGGS WINDOWS & LINUX</li>
+  </ul>
+  <p>Rp10.000 / bulan</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<div class="card">
+  <h3>Paket 2</h3>
+  <ul>
+    <li>CPU 200%</li>
+    <li>DISK CPU 36</li>
+    <li>MEMORY 35</li>
+    <li>SLOT PLAYER 100</li>
+    <li>OPEN PORT VOICE</li>
+    <li>EGGS WINDOWS & LINUX</li>
+  </ul>
+  <p>Rp20.000 / bulan</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<div class="card">
+  <h3>Paket 3</h3>
+  <ul>
+    <li>CPU 250%</li>
+    <li>DISK CPU 46</li>
+    <li>MEMORY 45</li>
+    <li>SLOT PLAYER 150</li>
+    <li>OPEN PORT VOICE</li>
+    <li>EGGS WINDOWS & LINUX</li>
+  </ul>
+  <p>Rp30.000 / bulan</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<div class="card">
+  <h3>Paket 4</h3>
+  <ul>
+    <li>CPU 300%</li>
+    <li>DISK CPU 56</li>
+    <li>MEMORY 55</li>
+    <li>SLOT PLAYER 200</li>
+    <li>OPEN PORT VOICE</li>
+    <li>EGGS WINDOWS & LINUX</li>
+  </ul>
+  <p>Rp40.000 / bulan</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<div class="card">
+  <h3>Paket 5</h3>
+  <ul>
+    <li>CPU 350%</li>
+    <li>DISK CPU 76</li>
+    <li>MEMORY 75</li>
+    <li>SLOT PLAYER 250</li>
+    <li>OPEN PORT VOICE</li>
+    <li>EGGS WINDOWS & LINUX</li>
+  </ul>
+  <p>Rp50.000 / bulan</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<a class="btn back" onclick="show('home')">Kembali</a>
+
+  </section>  <!-- BOT -->  <section id="bot" class="hidden">
+    <h2>Paket Hosting Bot</h2><div class="card">
+  <h3>Paket 1</h3>
+  <ul>
+    <li>RAM: 2 GB</li>
+    <li>CORE: 1</li>
+    <li>SPACE : 5 GB</li>
+  </ul>
+  <p>Rp2.000 / bulan</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<div class="card">
+  <h3>Paket 2</h3>
+  <ul>
+    <li>RAM: 5 GB</li>
+    <li>CORE: 2</li>
+    <li>SPACE : 10 GB</li>
+  </ul>
+  <p>Rp5.000 / bulan</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<a class="btn back" onclick="show('home')">Kembali</a>
+
+  </section>  <!-- PANEL -->  <section id="panel" class="hidden">
+    <h2>Admin Panel</h2><div class="card">
+  <h3>Panel Private</h3>
+  <ul>
+    <li>Create User</li>
+    <li>Create Server</li>
+    <li>Full Access</li>
+  </ul>
+  <p>Rp50.000</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<div class="card">
+  <h3>Panel Publik</h3>
+  <ul>
+    <li>Create User</li>
+    <li>Create server</li>
+    <li>Limited Access</li>
+  </ul>
+  <p>Rp20.000</p>
+  <a class="btn" href="https://wa.me/6283843066892">Order Sekarang</a>
+</div>
+
+<a class="btn back" onclick="show('home')">Kembali</a>
+
+  </section></div><script>
+  function show(id){
+    document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));
+    document.getElementById(id).classList.remove('hidden');
+    window.scrollTo(0,0);
+  }
+</script></body>
+</html>
